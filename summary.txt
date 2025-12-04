@@ -1,0 +1,13 @@
+EXECUTIVE SUMMARY: CAMPUS ENERGY USE
+====================================
+Generated on: 2025-12-04 18:26:30.932595
+
+Total Campus Consumption: 140,617.72 kWh
+Highest Consuming Building: Building_C (35,278.55 kWh)
+
+Building Performance Breakdown:
+-------------------------------
+- Building_A: Total=35,239.32, Avg Reading=16.31
+- Building_B: Total=35,064.51, Avg Reading=16.23
+- Building_C: Total=35,278.55, Avg Reading=16.33
+- Building_D: Total=35,035.34, Avg Reading=16.21
