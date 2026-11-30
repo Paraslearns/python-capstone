@@ -1,6 +1,6 @@
 import pandas as pd
 import matplotlib.pyplot as plt
-import o
+import os
 from pathlib import Path
 import glob
 import numpy as np
